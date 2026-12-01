@@ -1,0 +1,26 @@
+fastapi
+uvicorn[standard]
+
+# Configuration
+pydantic
+pydantic-settings
+
+# Database
+sqlalchemy[asyncio]
+asyncpg
+alembic
+
+# Redis
+redis
+
+# Authentication
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Validation
+email-validator
+
+# Testing
+pytest
+pytest-asyncio
+httpx
